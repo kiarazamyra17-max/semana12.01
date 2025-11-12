@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8; /* Fondo gris claro, similar al prototipo */
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px; /* Ancho máximo para centrar el contenido */
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    padding-left: 0; /* Asegura que esté alineado con la galería */
+}
+
+/* Estilo principal de la galería usando CSS Grid */
+.galeria {
+    display: grid;
+    /* Define la cuadrícula: 2 filas y 3 columnas de igual tamaño */
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    /* Espacio entre las imágenes (gap) */
+    gap: 15px; 
+}
+
+/* Contenedor de cada imagen */
+.imagen-item {
+    /* Mantiene las dimensiones de la celda de la cuadrícula */
+    width: 100%;
+    /* Opcional: para asegurar la relación de aspecto si es necesario, pero Grid se encarga */
+}
+
+/* Estilo para la imagen en sí */
+.imagen-item img {
+    width: 100%; /* La imagen ocupa todo el ancho de su contenedor */
+    height: 100%; /* La imagen ocupa toda la altura de su contenedor */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse, recortando si es necesario */
+    display: block; /* Elimina el espacio extra debajo de las imágenes (comportamiento de inline) */
+}
+
+/* Media Query opcional para dispositivos más pequeños (se mantiene en 3 columnas en el prototipo, 
+   pero se puede agregar si deseas un diseño más adaptable) 
+@media (max-width: 768px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .galeria {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 1fr);
+    }
+}
+*/
